@@ -130,21 +130,6 @@ Example:
 
 ---
 
-## 📸 Screenshots
-
-*Add your screenshots here*
-
-* Node Creation
-* Search Results
-* User List
-
----
-
-## 🎥 Demo Video
-
-*Add your Sway / Google Drive link here*
-
----
 
 ## 📁 Project Structure
 
